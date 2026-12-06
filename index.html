@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#090d2b" />
+    <meta name="description" content="A short touch-friendly platformer about Thomas Alva Edison for A2 English classes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Edison's Bright Idea" />
+    <meta property="og:description" content="A short touch-friendly platformer about Thomas Alva Edison for A2 English classes." />
+    <title>Edison's Bright Idea</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="screen" width="320" height="192"></canvas>
+
+      <div id="hud" class="hidden">
+        <div class="hud-box hud-bulbs"><span id="hud-bulb-icon"></span><span>×</span><span id="hud-bulbs">0</span></div>
+        <div class="hud-box hud-inv"><span class="hud-label">INVENTIONS</span><div id="hud-slots"></div></div>
+        <div class="hud-btns">
+          <button id="btn-mute" class="icon-btn" aria-label="Sound on/off"></button>
+          <button id="btn-fs" class="icon-btn" aria-label="Full screen"></button>
+        </div>
+      </div>
+
+      <div id="controls" class="hidden">
+        <div id="dpad">
+          <div id="btn-left" class="ctl"><svg viewBox="0 0 10 10"><path d="M7 1 L2 5 L7 9 Z" /></svg></div>
+          <div id="btn-right" class="ctl"><svg viewBox="0 0 10 10"><path d="M3 1 L8 5 L3 9 Z" /></svg></div>
+        </div>
+        <div id="jumpzone">
+          <div id="btn-jump" class="ctl"><svg viewBox="0 0 10 10"><path d="M1 7 L5 2 L9 7 Z" /></svg><span>JUMP</span></div>
+        </div>
+      </div>
+
+      <div id="toast"></div>
+      <div id="overlay"></div>
+      <div id="rotate"><div class="rotate-icon">⟳</div><p>Please turn your device<br />sideways to play</p></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,181 @@
+% A2 oral presentation script about Thomas Alva Edison.
+% Build: tectonic edison-script.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1.8cm,top=1.6cm,bottom=1.8cm]{geometry}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \setmainfont{texgyreheros}[
+    Extension=.otf,
+    UprightFont=*-regular,
+    BoldFont=*-bold,
+    ItalicFont=*-italic,
+    BoldItalicFont=*-bolditalic]
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage{tgheros}
+  \renewcommand{\familydefault}{\sfdefault}
+\fi
+\usepackage[english]{babel}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{fancyhdr}
+
+\definecolor{ink}{HTML}{2A1A10}
+\definecolor{gold}{HTML}{F5B51E}
+\definecolor{paper}{HTML}{FFF3D6}
+\definecolor{night}{HTML}{1B2062}
+\definecolor{bulbred}{HTML}{B3283A}
+\definecolor{steel}{HTML}{3A66B2}
+
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\linespread{1.12}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\color{gray}Edison's Bright Idea --- English class, level A2}
+\fancyfoot[R]{\small\color{gray}\thepage}
+
+\newcommand{\dir}[1]{{\small\itshape\color{steel}[#1]}}
+\newcommand{\kw}[1]{\textbf{\color{bulbred}#1}}
+\newcommand{\pause}{\unskip\ {\color{gray}/}\ \ignorespaces}
+
+\newtcolorbox{scriptpart}[2]{
+  enhanced, breakable,
+  colback=white, colframe=ink, boxrule=0.8pt, arc=2pt,
+  left=8pt, right=8pt, top=6pt, bottom=6pt,
+  attach boxed title to top left={xshift=8pt, yshift=-8pt},
+  boxed title style={colback=gold, colframe=ink, boxrule=0.8pt, arc=2pt},
+  coltitle=ink, fonttitle=\bfseries,
+  title={#1\quad{\normalfont\small(#2)}},
+  before skip=12pt, after skip=6pt
+}
+
+\begin{document}
+
+\begin{tcolorbox}[colback=night, colframe=ink, boxrule=1pt, arc=3pt, left=12pt, right=12pt, top=10pt, bottom=10pt]
+  \color{white}
+  {\Large\bfseries Thomas Alva Edison}\\[2pt]
+  {\large\color{gold}\bfseries The Man Who Lit Up the World}\\[6pt]
+  {\small Oral presentation script \quad$\cdot$\quad Level A2 \quad$\cdot$\quad About 2 minutes \quad$\cdot$\quad 1 speaker}
+\end{tcolorbox}
+
+\begin{tcolorbox}[colback=paper, colframe=gold, boxrule=0.8pt, arc=2pt, left=8pt, right=8pt, top=4pt, bottom=4pt]
+\small
+\textbf{Cómo usar este guion:} lee las partes en inglés en voz alta, despacio y mirando al público.
+Las indicaciones \dir{en azul} son acciones (no se leen). La barra \pause marca una pausa corta.
+Las palabras en \kw{rojo} son las palabras clave: dilas con más fuerza.
+\end{tcolorbox}
+
+\begin{scriptpart}{1. Introduction}{about 10 s}
+\dir{Saluda, sonríe y muestra una imagen de Edison.}\\
+Good morning, everyone! \pause Today I want to talk about a famous \kw{inventor}. \pause
+His name is \kw{Thomas Alva Edison}.
+\end{scriptpart}
+
+\begin{scriptpart}{2. Childhood}{about 25 s}
+Edison was \kw{born} on \kw{February 11, 1847}, in \kw{Milan, Ohio}. \pause
+He was the youngest of four children. \pause
+When he was seven, his family moved to Port Huron, Michigan. \pause
+He only went to school for \kw{three months}. \pause
+His teacher said he was a difficult student, \pause so his \kw{mother} taught him at home. \pause
+She loved his \kw{curiosity}!
+\end{scriptpart}
+
+\begin{scriptpart}{3. A young worker}{about 25 s}
+At the age of ten, Edison made his first \kw{laboratory} in his parents' house. \pause
+He studied chemistry and electricity. \pause
+At twelve, he sold \kw{newspapers} and candy on \kw{trains}. \pause
+He also made his own newspaper: \pause \textit{the Weekly Herald}. \pause
+At sixteen, he worked as a \kw{telegraph operator}. \pause
+In 1869, he arrived in New York.
+\end{scriptpart}
+
+\begin{scriptpart}{4. The inventions of Menlo Park}{about 30 s}
+\dir{Muestra un foco o señala la pantalla del juego.}\\
+In \kw{1876}, Edison opened his laboratory in \kw{Menlo Park}. \pause
+There, he made the \kw{phonograph}. \pause It can \kw{record} and \kw{play} sounds. \pause
+He also improved the \kw{carbon microphone} for telephones. \pause
+And in \kw{1879}, \pause he made a better \kw{light bulb} \pause with a \kw{bamboo} filament.
+\end{scriptpart}
+
+\begin{scriptpart}{5. His legacy}{about 20 s}
+Edison also worked with electricity, batteries and movies. \pause
+He helped to bring \kw{electricity} to homes and businesses. \pause
+His \kw{Kinetoscope} showed \kw{moving pictures}. \pause
+He registered \kw{1,093 patents}! \pause
+He died on October 18, 1931, \pause in West Orange, New Jersey.
+\end{scriptpart}
+
+\begin{scriptpart}{6. Closing}{about 10 s}
+\dir{Señala la pantalla táctil e invita a un compañero a jugar.}\\
+Today, we use his ideas every day. \pause
+Now, let's play a game! \pause Help Edison find his \kw{five inventions}. \pause
+Thank you for listening!
+\end{scriptpart}
+
+\vspace{6pt}
+\begin{tcolorbox}[colback=white, colframe=ink, boxrule=0.8pt, arc=2pt, title={\bfseries Timeline}, colbacktitle=gold, coltitle=ink, left=6pt, right=6pt]
+\small
+\begin{tabularx}{\linewidth}{@{}l >{\raggedright\arraybackslash}X @{\hspace{14pt}} l >{\raggedright\arraybackslash}X@{}}
+\textbf{1847}   & Born in Milan, Ohio            & \textbf{1869} & New York: Universal Stock Printer \\
+\textbf{Age 7}  & Moves to Port Huron, Michigan  & \textbf{1876} & Laboratory in Menlo Park (phonograph) \\
+\textbf{Age 10} & His first laboratory at home   & \textbf{1879} & Light bulb with a bamboo filament \\
+\textbf{Age 12} & Sells newspapers on trains     & \textbf{Later} & Electricity for homes, Kinetoscope \\
+\textbf{Age 16} & Telegraph operator             & \textbf{1931} & Dies in West Orange, New Jersey \\
+\end{tabularx}
+\end{tcolorbox}
+
+\begin{multicols}{2}
+\begin{tcolorbox}[colback=white, colframe=ink, boxrule=0.8pt, arc=2pt, title={\bfseries Vocabulary / Vocabulario}, colbacktitle=gold, coltitle=ink, left=6pt, right=6pt]
+\small
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}l X@{}}
+inventor        & inventor/a \\
+invention       & invento \\
+to be born      & nacer \\
+laboratory      & laboratorio \\
+light bulb      & foco, bombilla \\
+to record       & grabar \\
+sound           & sonido \\
+moving pictures & imágenes en movimiento \\
+patent          & patente \\
+curiosity       & curiosidad \\
+\end{tabularx}
+\end{tcolorbox}
+
+\columnbreak
+
+\begin{tcolorbox}[colback=white, colframe=ink, boxrule=0.8pt, arc=2pt, title={\bfseries Past simple (pasado simple)}, colbacktitle=gold, coltitle=ink, left=6pt, right=6pt]
+\small
+\begin{tabular}{@{}l@{\ $\to$\ }l@{\hspace{2.2em}}l@{\ $\to$\ }l@{}}
+be    & \textbf{was}    & make & \textbf{made} \\
+go    & \textbf{went}   & sell & \textbf{sold} \\
+teach & \textbf{taught} & move & \textbf{moved} \\
+say   & \textbf{said}   & work & \textbf{worked} \\
+\end{tabular}
+\end{tcolorbox}
+
+\begin{tcolorbox}[colback=white, colframe=ink, boxrule=0.8pt, arc=2pt, title={\bfseries Pronunciation tips}, colbacktitle=gold, coltitle=ink, left=6pt, right=6pt]
+\small
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}l X@{}}
+Edison       & \textit{ED}-i-sun \\
+phonograph   & \textit{FOH}-nuh-graf \\
+laboratory   & \textit{LAB}-ruh-tor-ee \\
+Ohio         & oh-\textit{HAI}-oh \\
+patent       & \textit{PAT}-ent \\
+Kinetoscope  & ki-\textit{NET}-uh-scope \\
+\end{tabularx}
+\smallskip
+{\footnotesize La sílaba en \textit{cursiva} es la que suena más fuerte.}
+\end{tcolorbox}
+\end{multicols}
+
+\end{document}
